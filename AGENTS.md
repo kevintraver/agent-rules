@@ -3,6 +3,7 @@
 - Use `agent-browser` for anything that needs a real browser (screenshots, forms, logins, testing web apps)
 - If a public site fails to load in agent-browser with a connection error, use the `adguard-dns` skill before trying anything else.
 - Install agent skills with `npx skills add <package>` (e.g. `npx skills add vercel-labs/agent-skills`), not by cloning or copying skill folders by hand. Use `npx skills find`, `update`, and `remove` to search for, update, and uninstall them.
+- Local dev servers: prefer `portless` (global install, not `npx`): bare `portless` runs the `dev` script, `portless run <cmd>` anything else. Take the URL from its output or `portless list`; don't guess ports. The proxy is a launchd service, so it's already running. If a project won't work with it, run `portless doctor` and suggest a fix.
 - Lockfile merge conflicts: delete the lockfile and regenerate it with the package manager's install command.
 - zsh: don't start an unquoted word with `=` (e.g. `echo ====`). zsh treats `=word` as a command lookup and aborts the whole line if it finds none. Quote it or use `---` instead.
 - zsh: quote any argument containing `*`, `?`, or `[` (e.g. `grep --include='*.ts'`, `find . -name '*.md'`). zsh expands globs in every word, including flags, and aborts the whole line with `no matches found` if nothing matches.
