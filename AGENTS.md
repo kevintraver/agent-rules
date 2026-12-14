@@ -4,7 +4,6 @@
 - If a public site fails to load in agent-browser with a connection error, use the `adguard-dns` skill before trying anything else.
 - Don't use `cua-driver` (its CLI, skill, or MCP tools) to drive desktop apps unless explicitly asked.
 - Install agent skills with `npx skills add <package>` (e.g. `npx skills add vercel-labs/agent-skills`), not by cloning or copying skill folders by hand. Use `npx skills find`, `update`, and `remove` to search for, update, and uninstall them.
-- When I ask which skills exist or are good for something (e.g. "what skills are good for creating diagrams"), search my 🤖 Agent Skills database in Notion first (data source `collection://f5befca3-2efd-47a1-9392-f03a91e464c0`) and answer from it. Only fall back to `npx skills find` if nothing there fits, and say that you did.
 - Local dev servers: prefer `portless` (global install, not `npx`): bare `portless` runs the `dev` script, `portless run <cmd>` anything else. Take the URL from its output or `portless list`; don't guess ports. The proxy is a launchd service, so it's already running. If a project won't work with it, run `portless doctor` and suggest a fix.
 - Lockfile merge conflicts: delete the lockfile and regenerate it with the package manager's install command.
 - zsh: don't start an unquoted word with `=` (e.g. `echo ====`). zsh treats `=word` as a command lookup and aborts the whole line if it finds none. Quote it or use `---` instead.
