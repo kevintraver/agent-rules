@@ -2,6 +2,7 @@
 
 - Never print secret values.
 - Use `agent-browser` for browser work.
+- In T3 Code, prefer `preview_*` over `agent-browser`.
 - Never take over my mouse, keyboard, or desktop without explicit permission.
 - Manage agent skills with `npx skills`.
 - Use global `portless` for local dev servers.
